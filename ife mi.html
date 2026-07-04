@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For My Queen Ifeoluwa ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+height:100vh;
+overflow:hidden;
+display:flex;
+justify-content:center;
+align-items:center;
+font-family:'Poppins',sans-serif;
+background:linear-gradient(-45deg,#ff0080,#ff4da6,#ff99cc,#ff66b3);
+background-size:400% 400%;
+animation:bgMove 10s ease infinite;
+}
+
+@keyframes bgMove{
+0%{background-position:0% 50%;}
+50%{background-position:100% 50%;}
+100%{background-position:0% 50%;}
+}
+
+.container{
+width:90%;
+max-width:800px;
+padding:40px;
+text-align:center;
+background:rgba(255,255,255,.12);
+backdrop-filter:blur(20px);
+border-radius:25px;
+box-shadow:0 0 35px rgba(255,255,255,.2);
+color:white;
+z-index:10;
+animation:fade 2s;
+}
+
+@keyframes fade{
+from{
+opacity:0;
+transform:translateY(50px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+h1{
+font-family:'Great Vibes',cursive;
+font-size:70px;
+margin-bottom:10px;
+}
+
+h2{
+font-size:35px;
+margin-bottom:20px;
+}
+
+#typing{
+font-size:22px;
+line-height:40px;
+min-height:160px;
+}
+
+button{
+margin-top:30px;
+padding:18px 40px;
+font-size:20px;
+border:none;
+border-radius:50px;
+background:white;
+color:#ff0080;
+cursor:pointer;
+transition:.4s;
+font-weight:bold;
+}
+
+button:hover{
+transform:scale(1.1);
+box-shadow:0 0 20px white;
+}
+
+#letter{
+display:none;
+margin-top:40px;
+font-size:20px;
+line-height:40px;
+animation:show 2s;
+}
+
+@keyframes show{
+from{
+opacity:0;
+transform:scale(.7);
+}
+to{
+opacity:1;
+transform:scale(1);
+}
+}
+
+.heart{
+position:absolute;
+bottom:-100px;
+font-size:30px;
+animation:float linear infinite;
+opacity:.8;
+}
+
+@keyframes float{
+0%{
+transform:translateY(0) rotate(0deg);
+opacity:1;
+}
+100%{
+transform:translateY(-120vh) rotate(360deg);
+opacity:0;
+}
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>My Queen ❤️</h1>
+
+<h2>Ifeoluwa</h2>
+
+<p id="typing"></p>
+
+<button onclick="openLetter()">Open My Heart ❤️</button>
+
+<div id="letter">
+
+<h2>Forever & Always 💍</h2>
+
+<p>
+My Dearest Ifeoluwa,
+
+From the very first moment you came into my life, everything became brighter.
+
+You are my sunshine on cloudy days,
+my peace in difficult moments,
+my greatest blessing,
+and my answered prayer.
+
+Every smile you wear melts my heart.
+
+Every laugh you share becomes my favorite melody.
+
+Every second with you is a memory I never want to lose.
+
+If I had another life,
+I would still search every corner of the world until I found you again.
+
+You are my today,
+my tomorrow,
+and my forever.
+
+No matter where life takes us,
+my heart will always choose you.
+
+I love you more than words could ever explain.
+
+Forever Yours ❤️
+
+</p>
+
+</div>
+
+</div>
+
+<script>
+const message="Every heartbeat whispers your name, Ifeoluwa. Loving you is the easiest and most beautiful thing I have ever done. You are my happiness, my peace, my Queen, and my forever love. ❤️";
+
+let i=0;
+
+function typing(){
+
+if(i<message.length){
+
+document.getElementById("typing").innerHTML+=message.charAt(i);
+
+i++;
+
+setTimeout(typing,45);
+
+}
+
+}
+
+typing();
+
+function openLetter(){
+
+document.getElementById("letter").style.display="block";
+
+for(let i=0;i<80;i++){
+
+let heart=document.createElement("div");
+
+heart.className="heart";
+
+heart.innerHTML=["❤️","💖","💕","💗","💘"][Math.floor(Math.random()*5)];
+
+heart.style.left=Math.random()*100+"vw";
+
+heart.style.animationDuration=(Math.random()*5+5)+"s";
+
+heart.style.fontSize=(Math.random()*30+20)+"px";
+
+document.body.appendChild(heart);
+
+setTimeout(()=>{
+heart.remove();
+},10000);
+
+}
+
+}
+</script>
+
+</body>
+</html>
